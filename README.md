@@ -1,34 +1,35 @@
-# রংপুর 3D: পুলিশ লাইন্স স্কুল অ্যান্ড কলেজ ও আশপাশ
+<a href="https://deniadalam.github.io/plscr-rangpur-3d/"><img src="preview.jpg" alt="Aerial view of the 3D model: the school campus with the stadium, lakes and town around it" width="100%"></a>
 
-ক্যাম্পাস আর তার চারপাশের একটি 3D মডেল, ব্রাউজারেই চলে। ফোন বা কম্পিউটার, কিছু ইনস্টল করতে হয় না।
+# Rangpur in 3D
 
-**দেখুন: https://deniadalam.github.io/plscr-rangpur-3d/**
+Walk through Police Lines School and College, Rangpur, and the neighbourhood around it. It runs in the browser on a phone or a computer, with nothing to install.
 
-![ক্যাম্পাস ও আশপাশের দৃশ্য](preview.jpg)
+**[Start walking](https://deniadalam.github.io/plscr-rangpur-3d/)** · **[বাংলায় পড়ুন](README.bn.md)**
 
-## কী আছে
+## What you can see
 
-- পুলিশ লাইন্স স্কুল অ্যান্ড কলেজের পুরো ক্যাম্পাস, সকালের অ্যাসেম্বলিসহ
-- রংপুর চিড়িয়াখানা ও শিশু পার্ক, ক্রিকেট গার্ডেন, কালেক্টরেট ঈদগাহ মাঠ, টেনিস কমপ্লেক্স, রংপুর সরকারি কলেজ, রংপুর সরকারি বালিকা উচ্চ বিদ্যালয়, স্টেডিয়াম, চিকলি বিল ও সিটি চিকলি পার্ক
-- সকাল, দুপুর, বিকেল, সূর্যাস্ত, রাত; কুয়াশা ও বৃষ্টি
-- জয়স্টিক বা কিবোর্ডে হাঁটা, যেকোনো জায়গায় জুম, ম্যাপ, ট্যুর, ছবি তোলা
+- The whole campus, with the morning assembly on the field
+- Rangpur Zoo and its children's park, the Cricket Garden, the Collectorate Eidgah field and the tennis complex
+- Rangpur Government College, Rangpur Government Girls' High School and the stadium
+- Chikli Beel and City Chikli Park
 
-শুধু ক্যাম্পাসের সংস্করণ: https://deniadalam.github.io/plscr-campus-3d/
+You can switch between morning, noon, afternoon, sunset and night, and turn on fog or rain. Move with the on-screen joystick or the keyboard, open the map, take a guided tour or save a photo.
 
-## জেনে রাখুন
+For the campus alone, see [PLSCR campus in 3D](https://github.com/DeniadAlam/plscr-campus-3d).
 
-- এটি নস্টালজিয়া থেকে বানানো ব্যক্তিগত প্রকল্প, কোনো প্রতিষ্ঠানের আনুষ্ঠানিক ওয়েবসাইট নয়।
-- ক্যাম্পাস বানানো হয়েছে ছবি ও ভিডিও দেখে। আশপাশের বাড়ির উচ্চতা, রং আর কিছু ছোট জিনিসের জায়গা আনুমানিক।
+## Good to know
 
-## নিজের কম্পিউটারে চালানো
+This is a personal project made out of nostalgia. It is not an official site of any institution. The campus was modelled from photos and video, and the heights, colours and some positions of nearby buildings are estimates.
 
-```
+## Run it yourself
+
+```bash
 python -m http.server 8000
 ```
 
-তারপর ব্রাউজারে `http://localhost:8000` খুলুন।
+Then open `http://localhost:8000`.
 
-## কৃতজ্ঞতা
+## Credits
 
-- রাস্তা, পুকুর আর বাড়ির নকশা (`town.json`): © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL লাইসেন্সে
-- 3D ইঞ্জিন: [three.js](https://threejs.org), MIT লাইসেন্সে
+- Roads, ponds and building outlines in `town.json`: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the ODbL
+- 3D engine: [three.js](https://threejs.org), under the MIT licence
